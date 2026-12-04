@@ -26,7 +26,10 @@
 
 <table>
 <tr>
-<td><><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50"/></td>
+<td><img src="https://cdn.simpleicons.org/amazonaws/FF9900"
+       width="50"
+       height="50"
+       alt="Amazon Web Services"/></td>
 <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="50"/></td>
 <td><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="50"/></td>
 <td><img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" width="50"/></td>
