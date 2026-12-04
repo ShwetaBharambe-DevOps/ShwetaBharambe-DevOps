@@ -26,7 +26,7 @@
 
 <table>
 <tr>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50"/></td>
+<td><><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50"/></td>
 <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="50"/></td>
 <td><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="50"/></td>
 <td><img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" width="50"/></td>
