@@ -26,7 +26,12 @@
 
 <table>
 <tr>
-<td><img src="@aws-icons/svg/icons/architecture-service/amazon-ec2.svg" width="50"></td>
+<td><img
+    src="https://cdn.jsdelivr.net/npm/@aws-icons/svg@4.1.1/icons/architecture-group/aws-cloud.svg"
+    alt="AWS Cloud"
+    width="50"
+    height="50"
+  /></td>
 <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="50"/></td>
 <td><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="50"/></td>
 <td><img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" width="50"/></td>
